@@ -13,7 +13,7 @@ HubSpot's Android Mobile Chat SDK is designed to seamlessly integrate HubSpot Ch
 
 ## Introduction
 
-This is app is intended to demonstrate the HubSpot SDK and Push Capabilities to the demo application.
+This app is intended to demonstrate the HubSpot SDK and Push Capabilities to the demo application.
 
 For push notifications, this app contains a standard implementation of the `FirebaseMessagingService`.
 

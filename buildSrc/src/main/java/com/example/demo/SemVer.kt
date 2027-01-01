@@ -45,7 +45,7 @@ object SemVer {
      * build -> 7
      * code = 9008007
      *
-     * NOTE: Version code cannot be larger that 2_100_000_000.
+     * NOTE: Version code cannot be larger than 2_100_000_000.
      * see: https://developer.android.com/studio/publish/versioning.html
      */
     @JvmStatic
