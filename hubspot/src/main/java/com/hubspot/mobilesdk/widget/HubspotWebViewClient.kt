@@ -18,7 +18,7 @@ import timber.log.Timber
 import java.util.Locale
 
 /**
- * HubspotWebViewClient class uses custom javascript and render the messages in the logs for the script
+ * HubspotWebViewClient class uses custom javascript and renders the messages in the logs for the script
  */
 internal class HubspotWebViewClient : WebViewClient() {
 

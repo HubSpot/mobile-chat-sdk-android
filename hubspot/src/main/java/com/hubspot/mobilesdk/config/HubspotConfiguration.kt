@@ -90,7 +90,7 @@ internal sealed class HubspotConfigError : RuntimeException() {
      */
     data object MissingEnvironment : HubspotConfigError() {
         override val message: String
-            get() = "Couldn't find a environment from this file: $defaultConfigFileName"
+            get() = "Couldn't find an environment from this file: $defaultConfigFileName"
     }
 
     /**

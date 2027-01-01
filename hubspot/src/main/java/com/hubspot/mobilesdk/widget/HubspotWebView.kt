@@ -82,10 +82,10 @@ class HubspotWebView @JvmOverloads constructor(
     }
 
     /**
-     * This show method shows the ChatURL which updates the chatflow if it passes as an arguments
-     * It also manages the UserAgent for Mobile and integrated javascript for load the widget
-     * It embedded extra header for the language changes
-     * Finally, it load the URL including all the changes
+     * This show method shows the ChatURL which updates the chatflow if it is passed as an argument
+     * It also manages the UserAgent for Mobile and integrated javascript to load the widget
+     * It embeds an extra header for the language changes
+     * Finally, it loads the URL including all the changes
      */
     fun show(chatFlow: String? = null, pushData: PushNotificationChatData? = null) {
         this.hsThreadId = pushData?.threadId
